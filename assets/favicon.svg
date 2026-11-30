@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="마도도 가이드">
+  <rect width="64" height="64" rx="15" fill="#16181d"/>
+  <rect x="14" y="42" width="8" height="8" rx="2" fill="#6fc2a5"/>
+  <rect x="28" y="34" width="8" height="16" rx="2" fill="#f4f0e8"/>
+  <rect x="42" y="24" width="8" height="26" rx="2" fill="#b5623c"/>
+  <path d="M14 26h36" stroke="#f4f0e8" stroke-width="3" stroke-linecap="round"/>
+</svg>
